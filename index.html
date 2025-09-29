@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shubh Aangan | Vastu Interior Design</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        * {margin:0; padding:0; box-sizing:border-box; font-family:'Montserrat', sans-serif;}
+        body {line-height:1.6; color:#333; background-color:#fdf8f2;}
+        header {background-color:#f5e0c3; padding:60px 20px; text-align:center;}
+        header h1 {font-size:3em; color:#6b4226;}
+        header p {font-size:1.2em; color:#8b5e3c; margin-top:10px;}
+        nav {display:flex; justify-content:center; gap:30px; background-color:#f0d9b5; padding:15px 0; position:sticky; top:0; z-index:100;}
+        nav a {text-decoration:none; color:#6b4226; font-weight:600; transition:color 0.3s;}
+        nav a:hover {color:#a46b42;}
+        section {padding:60px 20px; max-width:1200px; margin:auto;}
+        h2 {text-align:center; margin-bottom:40px; font-size:2.5em; color:#6b4226;}
+        .services, .about, .testimonials, .contact {margin-bottom:60px;}
+        .service-cards, .testimonial-cards {display:grid; grid-template-columns:repeat(auto-fit, minmax(250px,1fr)); gap:30px;}
+        .card, .testimonial {background-color:#fff4e6; padding:25px; border-radius:15px; box-shadow:0 8px 15px rgba(0,0,0,0.1); transition:transform 0.3s; position:relative;}
+        .card:hover {transform:translateY(-10px);}
+        .card h3, .testimonial h3 {color:#8b5e3c; margin-bottom:15px;}
+        .card p, .testimonial p {color:#5a3b23;}
+        .about p, .contact p {text-align:center; color:#5a3b23; max-width:800px; margin:auto; line-height:1.8;}
+        .testimonial {font-style:italic; color:#5a3b23;}
+        .contact form {max-width:600px; margin:auto; display:flex; flex-direction:column; gap:20px;}
+        .contact input, .contact textarea {padding:12px; border-radius:8px; border:1px solid #ccc; font-size:1em;}
+        .contact button {padding:12px; background-color:#6b4226; color:white; border:none; border-radius:8px; font-size:1em; cursor:pointer; transition:background-color 0.3s;}
+        .contact button:hover {background-color:#a46b42;}
+        footer {background-color:#f5e0c3; text-align:center; padding:30px 20px; color:#6b4226;}
+        /* Vastu icons & images styling */
+        .card img {width:50px; height:50px; position:absolute; top:-25px; right:20px;}
+        header img {width:80px; margin-bottom:15px;}
+    </style>
+</head>
+<body>
+
+    <header data-aos="fade-down">
+        <img src="https://img.icons8.com/color/96/000000/lotus.png" alt="Shubh Aangan Logo">
+        <h1>Shubh Aangan</h1>
+        <p>Designing Spaces, Aligning Energies – Vastu Interior Design for Positive Living</p>
+    </header>
+
+    <nav data-aos="fade-up">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about" class="about" data-aos="fade-right">
+        <h2>About Us</h2>
+        <p>At Shubh Aangan, we blend modern interior aesthetics with the ancient wisdom of Vastu Shastra. Our mission is to create homes and workspaces that are not only visually stunning but also harmonious and energy-aligned, promoting positivity, prosperity, and well-being for our clients.</p>
+    </section>
+    <div class="about-gallery" data-aos="fade-up">
+  <h3 style="text-align:center; color:#6b4226; margin:40px 0 20px;">Design Inspirations</h3>
+  <div class="gallery-gridbCq">
+    <img src="a1.jpg" alt="Galloping Horses Wall Art">
+    <img src="a2.jpg" alt="Ornate Golden Doors">
+    <img src="a3.jpg" alt="Cow and Cranes Mural">
+    <img src="a4.jpg" alt="Framed Tribal Art">
+    <img src="a5.jpg" alt="Geometric Sculpture in Living Room">
+  </div>
+</div>
+
+
+    <section id="services" class="services" data-aos="fade-left">
+        <h2>Our Services</h2>
+        <div class="service-cards">
+            <div class="card" data-aos="zoom-in">
+                <img src="https://img.icons8.com/color/48/000000/house.png" alt="Residential Icon">
+                <h3>Residential Vastu Design</h3>
+                <p>Customized Vastu-aligned interiors for living rooms, bedrooms, kitchens, and more, creating a positive and harmonious home environment.</p>
+            </div>
+            <div class="card" data-aos="zoom-in" data-aos-delay="100">
+                <img src="https://img.icons8.com/color/48/000000/office.png" alt="Office Icon">
+                <h3>Commercial Vastu Design</h3>
+                <p>Optimized office and workspace layouts to boost productivity, energy flow, and overall well-being for employees and clients.</p>
+            </div>
+            <div class="card" data-aos="zoom-in" data-aos-delay="200">
+                <img src="https://img.icons8.com/color/48/000000/warning-shield.png" alt="Remedial Icon">
+                <h3>Remedial Solutions</h3>
+                <p>Practical fixes for existing spaces to correct Vastu imbalances without major renovations, ensuring energy harmony.</p>
+            </div>
+            <div class="card" data-aos="zoom-in" data-aos-delay="300">
+                <img src="https://img.icons8.com/color/48/000000/video-call.png" alt="Virtual Consultation Icon">
+                <h3>Virtual Consultations</h3>
+                <p>Online Vastu guidance and 3D visualization for clients globally, making positive design accessible wherever you are.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials" data-aos="fade-up">
+        <h2>Client Testimonials</h2>
+        <div class="testimonial-cards">
+            <div class="testimonial" data-aos="fade-right">
+                <p>“Shubh Aangan transformed my home into a sanctuary of peace and positivity. Their attention to Vastu details is impeccable!” – Priya M.</p>
+            </div>
+            <div class="testimonial" data-aos="fade-right" data-aos-delay="100">
+                <p>“Our office feels more productive and vibrant after their Vastu redesign. Truly amazing work!” – Rajesh K.</p>
+            </div>
+            <div class="testimonial" data-aos="fade-right" data-aos-delay="200">
+                <p>“Professional, knowledgeable, and creative. Highly recommend Shubh Aangan for any Vastu interior needs.” – Anjali S.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact" data-aos="fade-up">
+        <h2>Contact Us</h2>
+        <p>Ready to harmonize your space and uplift your energy? Get in touch with us today!</p>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <input type="text" placeholder="Phone Number">
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer data-aos="fade-up">
+        &copy; 2025 Shubh Aangan. All rights reserved.
+    </footer>
+
+    <!-- AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+    </script>
+
+</body>
+</html>
